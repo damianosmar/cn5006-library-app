@@ -1,0 +1,100 @@
+/* Βασικές ρυθμίσεις για όλη τη σελίδα */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Μενού πλοήγησης (Navbar) */
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 1.4rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    padding: 8px 14px;
+    border-radius: 4px;
+    background-color: #34495e;
+}
+
+nav a:hover {
+    background-color: #1abc9c;
+}
+
+/* Κεντρικό περιεχόμενο */
+.container {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Διάταξη πληροφοριών & εικόνας */
+.about-grid {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.about-grid img {
+    width: 45%;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+/* Το πλαίσιο του χάρτη (Πρέπει να έχει ύψος!) */
+#map {
+    height: 350px;
+    width: 100%;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #2c3e50;
+    color: white;
+    margin-top: 30px;
+}
+
+/* Responsive: Όταν ανοίγει σε κινητό (οθόνη κάτω από 768px) */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    .about-grid {
+        flex-direction: column;
+    }
+    .about-grid img {
+        width: 100%;
+    }
+}
